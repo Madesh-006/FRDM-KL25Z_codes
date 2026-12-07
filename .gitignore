@@ -1,0 +1,24 @@
+.cache/
+
+# Keil uVision
+*.uvguix.*
+*.uvoptx
+Objects/
+Listings/
+RTE/
+DebugConfig/
+*.bak
+
+# MCUXpresso / Eclipse
+Debug/
+Release/
+.metadata/
+
+# Build output
+*.o
+*.d
+*.elf
+*.axf
+*.bin
+*.hex
+*.map
